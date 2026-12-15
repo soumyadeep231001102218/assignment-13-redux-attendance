@@ -8,3 +8,6 @@ A centralized Redux Toolkit attendance management portal with student CRUD, dupl
 - Memoized `createSelector` derivations for attendance percentages, threshold defaulters, KPIs, and daily/monthly reports
 - `createAsyncThunk()` + `extraReducers` for student sync and batch attendance persistence
 - Automatic `localStorage` persistence & Vitest test suite (`npm test`)
+
+## Live Deployment
+Once deployed, the live site can be viewed at: [https://soumyadeep231001102218.github.io/assignment-13-redux-attendance/](https://soumyadeep231001102218.github.io/assignment-13-redux-attendance/)
